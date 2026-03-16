@@ -1,16 +1,38 @@
-# React + Vite
+🌐 World Countries Explorer
+Had l-proji hoa wahed l-application React kat-khdem b REST Countries API bach t-afichi l-ma3loumat 3la ga3 dowal l-3alam. T9der t-searchi, t-filtrier b l-9arat, w tchof l-detail dyal kol dawla.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✨ Features
+Real-time Data: Kat-jib l-ma3loumat direct mn REST Countries API.
 
-Currently, two official plugins are available:
+Filtering: T9der t-filtrier l-boldan 3la hsab l-9ara (Africa, Americas, Asia, Europe, Oceania).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Search: Search bar bach tl9a ay dawla b smiytha.
 
-## React Compiler
+Dark Mode: Design kiy-rtah fih l-3in (Light/Dark theme toggle).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Responsive: Khddam mzyan f l-PC w l-Portable.
 
-## Expanding the ESLint configuration
+Pagination: Bach l-page ma t-tkonch tqila, l-boldan m9smin 3la pages.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Tech Stack
+Frontend: React.js
+
+State Management: Hooks (useState, useEffect)
+
+Styling: CSS3 / Styled Components (aw Tailwind ila knti khdam bih)
+
+API: REST Countries API
+
+🚀 How to Run locally
+Clone the repo:
+
+Bash
+git clone https://github.com/your-username/your-repo-name.git
+Install dependencies:
+
+Bash
+npm install
+Start the app:
+
+Bash
+npm start
